@@ -1,0 +1,22 @@
+.pawaverify-email-preview {
+	max-width: 760px;
+	padding: 20px;
+}
+
+.pawaverify-email-preview__body {
+	min-height: 320px;
+	padding: 18px;
+	border: 1px solid #dcdcde;
+	background: #fff;
+	color: #1d2327;
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+	line-height: 1.6;
+}
+
+.pawaverify-email-preview__body p {
+	margin: 0 0 1em;
+}
+
+.pawaverify-email-preview__body p:last-child {
+	margin-bottom: 0;
+}
