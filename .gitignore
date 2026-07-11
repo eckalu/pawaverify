@@ -1,0 +1,8 @@
+.agents/
+.codex/
+tmp/
+output/
+dist/
+.DS_Store
+Thumbs.db
+*.log
